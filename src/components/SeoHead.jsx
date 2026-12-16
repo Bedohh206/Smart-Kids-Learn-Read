@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = "https://smartkidsquiz.app";
+const SITE_URL = "https://smartkidsprek.app";
 
 const seoByPath = {
   "/": {
